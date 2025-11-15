@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Map Application</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" />
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>🗺️ Interactive Map Explorer</h1>
+      <div class="search-container">
+        <input type="text" id="searchInput" placeholder="Search for locations or categories..." autocomplete="off">
+        <span class="search-icon">🔍</span>
+        <div id="searchResults"></div>
+      </div>
+    </div>
+
+    <div class="map-wrapper">
+      <div id="map"></div>
+      <button class="reset-btn" onclick="resetMapView()">🧭 Reset View</button>
+      <div class="legend">
+        <h3>📍 Locations</h3>
+        <div id="legendItems"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Leaflet JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+
+</html>
